@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7+SBlfX4zgo=",
+  "success": true,
+  "projectFilePath": "/home/armo38/RiderProjects/ApiDemo2/Core/ServiceLayer/ServiceLayer.csproj",
+  "expectedPackageFiles": [
+    "/home/armo38/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.19/microsoft.aspnetcore.app.ref.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}
