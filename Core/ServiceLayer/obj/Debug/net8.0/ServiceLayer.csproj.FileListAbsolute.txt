@@ -17,3 +17,4 @@
 /home/armo38/RiderProjects/ApiDemo2/Core/ServiceLayer/obj/Debug/net8.0/refint/ServiceLayer.dll
 /home/armo38/RiderProjects/ApiDemo2/Core/ServiceLayer/obj/Debug/net8.0/ServiceLayer.pdb
 /home/armo38/RiderProjects/ApiDemo2/Core/ServiceLayer/obj/Debug/net8.0/ref/ServiceLayer.dll
+/home/armo38/RiderProjects/ApiDemo2/Core/ServiceLayer/obj/Debug/net8.0/ServiceLayer.sourcelink.json

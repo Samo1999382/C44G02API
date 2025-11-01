@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TalabatDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d516dc3e8cb8614be8280cd836e46fb83d88ebf8")]
 [assembly: System.Reflection.AssemblyProductAttribute("TalabatDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TalabatDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

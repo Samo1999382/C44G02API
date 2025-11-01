@@ -9,3 +9,4 @@
 /home/armo38/RiderProjects/ApiDemo2/Shared/obj/Debug/net8.0/refint/Shared.dll
 /home/armo38/RiderProjects/ApiDemo2/Shared/obj/Debug/net8.0/Shared.pdb
 /home/armo38/RiderProjects/ApiDemo2/Shared/obj/Debug/net8.0/ref/Shared.dll
+/home/armo38/RiderProjects/ApiDemo2/Shared/obj/Debug/net8.0/Shared.sourcelink.json

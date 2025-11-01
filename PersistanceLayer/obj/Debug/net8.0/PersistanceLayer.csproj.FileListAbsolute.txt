@@ -19,3 +19,4 @@
 /home/armo38/RiderProjects/ApiDemo2/PersistanceLayer/obj/Debug/net8.0/refint/PersistanceLayer.dll
 /home/armo38/RiderProjects/ApiDemo2/PersistanceLayer/obj/Debug/net8.0/PersistanceLayer.pdb
 /home/armo38/RiderProjects/ApiDemo2/PersistanceLayer/obj/Debug/net8.0/ref/PersistanceLayer.dll
+/home/armo38/RiderProjects/ApiDemo2/PersistanceLayer/obj/Debug/net8.0/PersistanceLayer.sourcelink.json

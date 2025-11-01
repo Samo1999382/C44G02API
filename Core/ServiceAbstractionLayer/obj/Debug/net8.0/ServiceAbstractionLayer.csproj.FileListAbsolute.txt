@@ -15,3 +15,4 @@
 /home/armo38/RiderProjects/ApiDemo2/Core/ServiceAbstractionLayer/obj/Debug/net8.0/refint/ServiceAbstractionLayer.dll
 /home/armo38/RiderProjects/ApiDemo2/Core/ServiceAbstractionLayer/obj/Debug/net8.0/ServiceAbstractionLayer.pdb
 /home/armo38/RiderProjects/ApiDemo2/Core/ServiceAbstractionLayer/obj/Debug/net8.0/ref/ServiceAbstractionLayer.dll
+/home/armo38/RiderProjects/ApiDemo2/Core/ServiceAbstractionLayer/obj/Debug/net8.0/ServiceAbstractionLayer.sourcelink.json

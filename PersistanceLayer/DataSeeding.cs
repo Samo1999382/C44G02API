@@ -7,28 +7,28 @@ namespace PersistanceLayer.Data;
 
 public class DataSeeding(StoreDbContext _storeDbContext) : IDataSeeding
 {
-    public void DataSeed()
+    public async Task DataSeedAsync()
     {
-        if (_storeDbContext.Database.GetPendingMigrations().Any())
+        if ((await _storeDbContext.Database.GetPendingMigrationsAsync()).Any())
         {
-            _storeDbContext.Database.Migrate();
+            await _storeDbContext.Database.MigrateAsync();
         }
 
         if (!_storeDbContext.ProductBrands.Any())
         {
-            var productBrandsData = File.ReadAllText(@"../PersistanceLayer/DataSeed/brands.json");
-            var brands = JsonSerializer.Deserialize<List<ProductBrand>>(productBrandsData);
+            var productBrandsData = File.OpenRead(@"../PersistanceLayer/DataSeed/brands.json");
+            var brands = await JsonSerializer.DeserializeAsync<List<ProductBrand>>(productBrandsData);
 
             if (brands is not null && brands.Any())
             {
-                _storeDbContext.ProductBrands.AddRange(brands);
+                await _storeDbContext.ProductBrands.AddRangeAsync(brands);
             }
         }
         
         if (!_storeDbContext.ProductTypes.Any())
         {
-            var productTypesData = File.ReadAllText(@"../PersistanceLayer/DataSeed/types.json");
-            var types = JsonSerializer.Deserialize<List<ProductType>>(productTypesData);
+            var productTypesData = File.OpenRead(@"../PersistanceLayer/DataSeed/types.json");
+            var types = await JsonSerializer.DeserializeAsync<List<ProductType>>(productTypesData);
 
             if (types is not null && types.Any())
             {
@@ -38,8 +38,8 @@ public class DataSeeding(StoreDbContext _storeDbContext) : IDataSeeding
         
         if (!_storeDbContext.Products.Any())
         {
-            var productsData = File.ReadAllText(@"../PersistanceLayer/DataSeed/products.json");
-            var products = JsonSerializer.Deserialize<List<Product>>(productsData);
+            var productsData = File.OpenRead(@"../PersistanceLayer/DataSeed/products.json");
+            var products = await JsonSerializer.DeserializeAsync<List<Product>>(productsData);
 
             if (products is not null && products.Any())
             {
@@ -47,6 +47,6 @@ public class DataSeeding(StoreDbContext _storeDbContext) : IDataSeeding
             }
         }
         
-        _storeDbContext.SaveChanges();
+        await _storeDbContext.SaveChangesAsync();
     }
 }

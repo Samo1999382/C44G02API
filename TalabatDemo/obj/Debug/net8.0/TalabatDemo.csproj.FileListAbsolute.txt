@@ -154,3 +154,6 @@
 /home/armo38/RiderProjects/ApiDemo2/TalabatDemo/obj/Debug/net8.0/TalabatDemo.pdb
 /home/armo38/RiderProjects/ApiDemo2/TalabatDemo/obj/Debug/net8.0/TalabatDemo.genruntimeconfig.cache
 /home/armo38/RiderProjects/ApiDemo2/TalabatDemo/obj/Debug/net8.0/ref/TalabatDemo.dll
+/home/armo38/RiderProjects/ApiDemo2/TalabatDemo/bin/Debug/net8.0/AutoMapper.dll
+/home/armo38/RiderProjects/ApiDemo2/TalabatDemo/obj/Debug/net8.0/TalabatDemo.sourcelink.json
+/home/armo38/RiderProjects/ApiDemo2/TalabatDemo/bin/Debug/net8.0/TalabatDemo.staticwebassets.runtime.json

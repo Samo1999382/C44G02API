@@ -9,5 +9,15 @@
     <ItemGroup>
       <ProjectReference Include="..\Core\ServiceAbstractionLayer\ServiceAbstractionLayer.csproj" />
     </ItemGroup>
+    
+    <ItemGroup>
+        <FrameworkRefernce Include="Microsoft.AspNetCore.App" />
+    </ItemGroup>
+    
+    <ItemGroup>
+      <Reference Include="Microsoft.AspNetCore.Mvc.Core">
+        <HintPath>..\..\..\.nuget\packages\microsoft.aspnetcore.app.ref\8.0.19\ref\net8.0\Microsoft.AspNetCore.Mvc.Core.dll</HintPath>
+      </Reference>
+    </ItemGroup>
 
 </Project>

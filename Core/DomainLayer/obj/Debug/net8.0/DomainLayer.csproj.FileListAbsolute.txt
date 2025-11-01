@@ -9,3 +9,4 @@
 /home/armo38/RiderProjects/ApiDemo2/Core/DomainLayer/obj/Debug/net8.0/refint/DomainLayer.dll
 /home/armo38/RiderProjects/ApiDemo2/Core/DomainLayer/obj/Debug/net8.0/DomainLayer.pdb
 /home/armo38/RiderProjects/ApiDemo2/Core/DomainLayer/obj/Debug/net8.0/ref/DomainLayer.dll
+/home/armo38/RiderProjects/ApiDemo2/Core/DomainLayer/obj/Debug/net8.0/DomainLayer.sourcelink.json
