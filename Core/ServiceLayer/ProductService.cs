@@ -2,22 +2,30 @@ using AutoMapper;
 using DomainLayer.Contracts;
 using DomainLayer.Models;
 using ServiceAbstractionLayer;
+using ServiceLayer.Specifications;
+using Shared;
 using Shared.DTOs;
 
 namespace ServiceLayer;
 
 public class ProductService (IUnitOfWork _unitOfWork, IMapper _mapper) : IProductService
 {
-    public async Task<IEnumerable<ProductDto>> GetAllProductsAsync()
+    public async Task<PagenatedResult<ProductDto>> GetAllProductsAsync(ProductQueryParams queryParams)
     {
-        var products = await _unitOfWork.GetRepository<Product, int>().GetAllAsync();
+        var repo =  _unitOfWork.GetRepository<Product, int>();
+        var specs = new ProductWithBrandAndTypeSpecifications(queryParams);
+        var products = await repo.GetAllAsync(specs);
         var productDtos = _mapper.Map<IEnumerable<ProductDto>>(products);
-        return productDtos;
+        var countSpec = new ProductCountSpecifications(queryParams);
+        var totalCount = await repo.CountAsync(countSpec);
+        var pegenatedResult = new PagenatedResult<ProductDto>(queryParams.PageIndex, queryParams.PageSize, totalCount, productDtos);
+        return pegenatedResult;
     }
 
     public async Task<ProductDto?> GetProductByIdAsync(int id)
     {
-        var product = await _unitOfWork.GetRepository<Product, int>().GetByIdAsync(id);
+        var specs = new ProductWithBrandAndTypeSpecifications(id);
+        var product = await _unitOfWork.GetRepository<Product, int>().GetByIdAsync(specs);
         var productDto = _mapper.Map<ProductDto>(product);
         return productDto;
     }

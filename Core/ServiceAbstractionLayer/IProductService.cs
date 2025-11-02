@@ -1,11 +1,12 @@
 using DomainLayer.Models;
+using Shared;
 using Shared.DTOs;
 
 namespace ServiceAbstractionLayer;
 
 public interface IProductService
 {
-    Task<IEnumerable<ProductDto>>  GetAllProductsAsync();
+    Task<PagenatedResult<ProductDto>>  GetAllProductsAsync(ProductQueryParams queryParams);
     
     Task<ProductDto?> GetProductByIdAsync(int id);
     

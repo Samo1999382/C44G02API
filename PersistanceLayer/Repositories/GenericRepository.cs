@@ -17,4 +17,18 @@ public class GenericRepository<TEntity, TKey> (StoreDbContext _storeDbContext) :
     public void Update(TEntity entity) => _storeDbContext.Set<TEntity>().Update(entity);
 
     public void Remove(TEntity entity) => _storeDbContext.Set<TEntity>().Remove(entity);
+    public async Task<TEntity?> GetByIdAsync(ISpecifications<TEntity, TKey> spec)
+    {
+        return await SpecificationsEvaluator.CreateQuery(_storeDbContext.Set<TEntity>(), spec).FirstOrDefaultAsync();
+    }
+
+    public async Task<IEnumerable<TEntity>> GetAllAsync(ISpecifications<TEntity, TKey> spec)
+    {
+        return await SpecificationsEvaluator.CreateQuery(_storeDbContext.Set<TEntity>(), spec).ToListAsync();
+    }
+
+    public async Task<int> CountAsync(ISpecifications<TEntity, TKey> spec)
+    {
+        return await SpecificationsEvaluator.CreateQuery(_storeDbContext.Set<TEntity>(), spec).CountAsync();
+    }
 }

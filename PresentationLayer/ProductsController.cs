@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using ServiceAbstractionLayer;
+using Shared;
 using Shared.DTOs;
 
 namespace PresentationLayer;
@@ -9,9 +10,9 @@ namespace PresentationLayer;
 public class ProductsController (IServiceManager _serviceManager ) : ControllerBase
 {
     [HttpGet]
-    public async Task<ActionResult<ProductDto>> GetAllProducts()
+    public async Task<ActionResult<PagenatedResult<ProductDto>>> GetAllProducts([FromQuery]ProductQueryParams queryParams)
     {
-        var products = await _serviceManager.ProductService.GetAllProductsAsync();
+        var products = await _serviceManager.ProductService.GetAllProductsAsync(queryParams);
         return Ok(products);
     }
 

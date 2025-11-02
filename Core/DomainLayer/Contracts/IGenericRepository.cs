@@ -13,4 +13,9 @@ public interface IGenericRepository <TEntity, TKey> where TEntity : BaseEntity<T
     void Update(TEntity entity);
     
     void Remove(TEntity entity);
+    
+    Task<TEntity?> GetByIdAsync(ISpecifications<TEntity, TKey> spec);
+    Task<IEnumerable<TEntity>> GetAllAsync(ISpecifications<TEntity, TKey> spec);
+    
+    Task<int> CountAsync(ISpecifications<TEntity, TKey> spec);
 }
