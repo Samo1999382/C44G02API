@@ -1,5 +1,6 @@
 using AutoMapper;
 using DomainLayer.Contracts;
+using DomainLayer.Exceptions;
 using DomainLayer.Models;
 using ServiceAbstractionLayer;
 using ServiceLayer.Specifications;
@@ -27,6 +28,9 @@ public class ProductService (IUnitOfWork _unitOfWork, IMapper _mapper) : IProduc
         var specs = new ProductWithBrandAndTypeSpecifications(id);
         var product = await _unitOfWork.GetRepository<Product, int>().GetByIdAsync(specs);
         var productDto = _mapper.Map<ProductDto>(product);
+        
+        if(product is null) throw new ProductNotFound(productDto.Id);
+        
         return productDto;
     }
 
